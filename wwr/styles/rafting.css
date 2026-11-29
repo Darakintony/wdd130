@@ -195,11 +195,14 @@ article {
 .socialmedia img {
     width: 30px;
     height: 30px;
+    vertical-align: middle;
 }
 
 footer {
     display: flex;
     justify-content: center;
+    align-items: center;
+    padding: 20px;
 
 }
 
@@ -217,10 +220,6 @@ footer {
 .contact-info h1 {
     grid-column: 1 / -1;
     text-align: center;
-}
-
-.contact-details {
-    line-height: 1.8;
 }
 
 .map iframe {
