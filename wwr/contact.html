@@ -29,16 +29,13 @@
     </div>
 
     <main>
-        <!-- <h1>Contact Us</h1> -->
 
-        <!-- Company Contact Information -->
         <section class="contact-info">
-            <!-- <h2>RiverRush Adventures</h2> -->
-            <h1>RiverRush Adventures</h1>
 
             <div class="contact-details">
-                <p>Bar Beach</p>
-                <p>Eti-Osa, Lagos</p>
+                <h1>RiverRush Adventures</h1>
+                <p>Plot GA 1 Ozumba Mbadiwe Avenue</p>
+                <p>Victoria Island, Lagos</p>
 
                 <p>
                     Phone:
@@ -53,11 +50,70 @@
                 </p>
             </div>
 
-            <div class="map">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31718.275881506273!2d3.412286460477956!3d6.421730935268888!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bf5396d137c03%3A0x1273b2f78a69fdf7!2sBar%20Beach!5e0!3m2!1sen!2sng!4v1795786922027!5m2!1sen!2sng">
-                </iframe>
-            </div>
         </section>
+
+
+        <!-- Contact Form -->
+        <div class="contact-content">
+            <div class="map">
+
+                <iframe title="Google Map showing Bar Beach, Lagos" src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d7929.307496343925!2d3.417068785319484!3d6.438495185426284!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sPlot%20GA%201%2C%20Ozumba%20Mbadiwe%20Avenue%2C%20Victoria%20Island%2C%20Lagos%20106104!5e0!3m2!1sen!2sng!4v1796216989431!5m2!1sen!2sng"></iframe>
+
+            </div>
+            <section class="contact-form">
+
+                <form action="#" method="post">
+
+                    <div class="form-item horizontal-item">
+                        <label for="fullname">Name:</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-item horizontal-item">
+                        <label for="useremail">Email:</label>
+                        <input type="email" id="useremail" name="useremail" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-item horizontal-item purpose">
+
+                        <span class="purpose-label">Message Purpose</span>
+
+                        <div class="radio-options">
+                            <label>
+                                <input type="radio" id="general-enquiry" name="purpose" value="general-inquiry" required>
+                                General Inquiry
+                            </label>
+
+                            <label>
+                                <input type="radio" id="reservation-question" name="purpose" value="reservation-question">
+                                Reservation Question
+                            </label>
+
+                            <label>
+                                <input type="radio" id="website-suggestion" name="purpose" value="website-suggestion">
+                                Website Suggestion
+                            </label>
+                        </div>
+
+                    </div>
+
+                    <div class="form-message">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" placeholder="Type your message here..." rows="5" required></textarea>
+                    </div>
+
+                    <div class="form-item newsletter">
+                        <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                        <label for="newsletter">
+                            Please subscribe me to the monthly newsletter
+                        </label>
+                    </div>
+
+                    <button type="submit">Send Message</button>
+
+                </form>
+            </section>
+        </div>
 
         <!-- Employee Profiles -->
         <section class="employee-profiles">
@@ -83,58 +139,6 @@
             </div>
         </section>
 
-        <!-- Contact Form -->
-        <section class="contact-form">
-            <h2>Send Us a Message</h2>
-
-            <form action="#" method="post">
-
-                <div class="form-item">
-                    <label for="fullname">Name:</label>
-                    <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
-                </div>
-
-                <div class="form-item">
-                    <label for="useremail">Email:</label>
-                    <input type="email" id="useremail" name="useremail" placeholder="Enter your email" required>
-                </div>
-
-                <fieldset>
-                    <legend>Message Purpose</legend>
-
-                    <label>
-                        <input type="radio" id="general-enquiry" name="purpose" value="general-inquiry" required>
-                        General Inquiry
-                    </label>
-
-                    <label>
-                        <input type="radio" id="reservation-question" name="purpose" value="reservation-question">
-                        Reservation Question
-                    </label>
-
-                    <label>
-                        <input type="radio" id="website-suggestion" name="purpose" value="website-suggestion">
-                        Website Suggestion
-                    </label>
-                </fieldset>
-
-                <div class="form-item">
-                    <label for="message">Message:</label>
-                    <textarea id="message" name="message" placeholder="Type your message here..." rows="5" required></textarea>
-                </div>
-
-                <div class="form-item newsletter">
-                    <input type="checkbox" id="newsletter" name="newsletter" value="yes">
-
-                    <label for="newsletter">
-                        Please subscribe me to the monthly newsletter
-                    </label>
-                </div>
-
-                <button type="submit">Send Message</button>
-
-            </form>
-        </section>
 
     </main>
 
